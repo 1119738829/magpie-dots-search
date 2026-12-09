@@ -1,0 +1,7 @@
+node_modules/
+profile/
+output/
+_历史中间文件_*/
+_历史中间文件_*
+*.log
+.env

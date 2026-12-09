@@ -1,0 +1,23 @@
+{
+  "name": "magpie-dots-search",
+  "version": "0.2.0",
+  "description": "Use Xiaohongshu's Dots AI as a Magpie search source, with note, image and comment lookup tools.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.0.0"
+  },
+  "magpie": {
+    "options": {
+      "timeoutMs": 50000,
+      "searchTimeoutMs": 26000,
+      "maxSources": 15,
+      "profileDir": "D:\\ai\\apps\\magpie-dots-search\\profile",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "headless": true
+    }
+  }
+}
